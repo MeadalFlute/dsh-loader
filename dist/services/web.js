@@ -1,0 +1,3 @@
+// Backward-compatible internal entry; upstream details belong to the adapter layer.
+export * from '../adapters/shared/web.js';
+//# sourceMappingURL=web.js.map
